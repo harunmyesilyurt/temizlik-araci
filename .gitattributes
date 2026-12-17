@@ -1,0 +1,3 @@
+# Windows araci: tum metin dosyalari CRLF satir sonuyla saklanir
+* text=auto eol=crlf
+*.png binary

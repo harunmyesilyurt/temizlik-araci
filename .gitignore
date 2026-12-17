@@ -1,0 +1,10 @@
+# Kişisel ayarlar ve bu bilgisayara ait veriler (paylaşılmaz)
+ayarlar.json
+temizlik-kaydi.txt
+uyku-bekcisi.txt
+son-tarama.xml
+son-guncelleme.xml
+guncelleme-sonuc.txt
+guncelleme-calistir.ps1
+guncelleme-yoksay.txt
+*.yedek-*

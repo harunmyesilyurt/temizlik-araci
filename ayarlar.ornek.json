@@ -1,0 +1,12 @@
+{
+    "ProjeKlasorleri":  [
+                            "%USERPROFILE%\\Desktop\\Projeler"
+                        ],
+    "KorunanKlasorler":  [
+                             "%USERPROFILE%\\Desktop\\Onemli"
+                         ],
+    "KorunanDesenler":  [
+                            "yedek",
+                            "sifre\\.txt"
+                        ]
+}
